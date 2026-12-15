@@ -112,6 +112,12 @@
 
 ---
 
+## 🗺 서비스 구조도
+
+<img src="docs/readme/architecture.svg" width="100%" alt="DuckSpace 서비스 구조도">
+
+---
+
 ## 🏗 Architecture & Code Structure
 
 ### Directory Structure
