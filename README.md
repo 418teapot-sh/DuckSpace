@@ -1,17 +1,49 @@
-# 🐥 DuckSpace (덕스페이스)
+<div align="center">
 
-> **덕질 굿즈를 수집·전시·교환하는 팬덤 공간 플랫폼의 백엔드 API 서버입니다.**
-> 굿즈 사진의 배경을 자동 제거해 나만의 "장식장"에 자유롭게 배치하고, 다른 유저와 굿즈를 교환하거나 이야기를 나눌 수 있습니다.
+<img src="docs/readme/logo.png" alt="덕스페이스" width="220">
 
-* **🌐 Service Link**: [https://duckspace.cloud](https://duckspace.cloud) *(백엔드 API 서버)*
-* **🖥️ Frontend**: [duck-space-frontend.vercel.app](https://duck-space-frontend.vercel.app) · [repo](https://github.com/Johminseo/DuckSpace-Frontend)
+### 프로 덕질러를 위한 덕질 플랫폼, 덕스페이스 (Backend)
 
-> ⚠️ 배포 환경의 Swagger 는 제출을 앞두고 **비공개로 전환했습니다**(API 전체 스펙이 인증 없이
-> 노출되는 걸 막기 위함). 로컬에서는 `http://localhost:8080/swagger-ui.html` 로 항상 열려 있습니다.
+멋쟁이사자처럼 14기 중앙해커톤 · 포텐셜 상
+
+<br>
+
+## 팀원
+
+| <img src="https://github.com/yeone0925.png" width="130" height="130"> | <img src="https://github.com/ahnjunggyu1114-sketch.png" width="130" height="130"> | <img src="https://github.com/Johminseo.png" width="130" height="130"> | <img src="https://github.com/418teapot-sh.png" width="130" height="130"> | <img src="https://github.com/RYU-TOMI.png" width="130" height="130"> | <img src="https://github.com/Yun-pix.png" width="130" height="130"> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [박예원](https://github.com/yeone0925) | [안정규](https://github.com/ahnjunggyu1114-sketch) | [조민서](https://github.com/Johminseo) | [송승환](https://github.com/418teapot-sh) | [유현준](https://github.com/RYU-TOMI) | [피윤혁](https://github.com/Yun-pix) |
+| Plan & Design | Frontend | Frontend | Backend · Infra | Backend | Backend |
+
+<br>
+
+## 서비스 소개
+
+<img src="docs/readme/slides/slide-01.webp" width="100%">
+<img src="docs/readme/slides/slide-02.webp" width="100%">
+<img src="docs/readme/slides/slide-03.webp" width="100%">
+<img src="docs/readme/slides/slide-04.webp" width="100%">
+<img src="docs/readme/slides/slide-05.webp" width="100%">
+<img src="docs/readme/slides/slide-06.webp" width="100%">
+<img src="docs/readme/slides/slide-07.webp" width="100%">
+<img src="docs/readme/slides/slide-08.webp" width="100%">
+<img src="docs/readme/slides/slide-09.webp" width="100%">
+<img src="docs/readme/slides/slide-10.webp" width="100%">
+<img src="docs/readme/slides/slide-11.webp" width="100%">
+<img src="docs/readme/slides/slide-12.webp" width="100%">
+<img src="docs/readme/slides/slide-13.webp" width="100%">
+
+### [덕스페이스 바로가기](https://duckspace.cloud) ![서비스 종료](https://img.shields.io/badge/서비스_종료-lightgrey)
+
+</div>
+
+<br>
+
+> 이 레포는 **백엔드 API 서버**입니다. 프론트엔드는 [DuckSpace-Frontend](https://github.com/Johminseo/DuckSpace-Frontend) 를 참고해 주세요.
+> 배포 환경의 Swagger 는 제출을 앞두고 비공개로 전환했고, 로컬에서는 `http://localhost:8080/swagger-ui.html` 로 열립니다.
 
 ---
-
-## 👥 Team & Role
+## 👥 백엔드 담당 도메인
 
 백엔드 개발자 3인이 도메인을 분담하여 병렬 개발을 진행했습니다.
 
@@ -49,17 +81,40 @@
 
 ## 🛠 Tech Stack
 
-* **Language & Framework**: Java 21, Spring Boot 4.1 (`spring-boot-starter-webmvc`, Jackson 3)
-* **Build & Tooling**: Gradle, Lombok
-* **Security & Auth**: Spring Security, JWT (Access / Refresh Token) — `jjwt`
-* **Database & Persistence**: Spring Data JPA, MySQL 8
-* **External API**: AWS S3(AWS SDK), remove.bg · OpenAI (별도 SDK 없이 JDK `HttpClient` 직접 호출)
-* **API Documentation**: springdoc-openapi (Swagger)
-* **DevOps**: GitHub Actions, AWS EC2, Nginx, Let's Encrypt, systemd
+### Backend
+
+![Java 21](https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot 4](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![MySQL 8](https://img.shields.io/badge/MySQL_8-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+
+### Infra · DevOps
+
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### External
+
+![remove.bg](https://img.shields.io/badge/remove.bg-1F1F1F?style=for-the-badge&logo=&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 > Spring Boot **4.x** 라 3.x 와 다른 점이 있습니다 — Jackson 은 `tools.jackson.*`(Jackson 3),
 > 웹 스타터는 `spring-boot-starter-webmvc`, 테스트 슬라이스 어노테이션도 패키지가 바뀌었습니다.
 > 서드파티 라이브러리를 추가할 때는 Boot 4 호환 여부를 먼저 확인해 주세요.
+
+---
+
+## 🗺 서비스 구조도
+
+<img src="docs/readme/architecture.svg" width="100%" alt="DuckSpace 서비스 구조도">
 
 ---
 
@@ -175,3 +230,8 @@ OPENAI_API_KEY=your_openai_key
    * `[Chore]:` 빌드 업무, 패키지 매니저 설정 등
 
 3. **PR Process**: PR 템플릿(Issue / As-Is / To-Be)을 작성하고 Label 및 Assignee 지정 후 리뷰를 진행합니다. (`main` 브랜치 직접 커밋 금지)
+
+
+## 라이선스
+
+코드는 별도 라이선스 파일을 두지 않았습니다. 로고 · 장표 이미지 등 디자인 에셋은 팀 소유이며 무단 사용을 허용하지 않습니다.
